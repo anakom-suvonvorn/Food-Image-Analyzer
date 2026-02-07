@@ -1,0 +1,17 @@
+[project]
+name = "food-image-analyzer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "fastapi>=0.128.4",
+    "httpx>=0.28.1",
+    "langchain>=1.2.9",
+    "langchain-openai>=1.1.7",
+    "pillow>=12.1.0",
+    "python-multipart>=0.0.22",
+    "requests>=2.32.5",
+    "uvicorn>=0.40.0",
+]
